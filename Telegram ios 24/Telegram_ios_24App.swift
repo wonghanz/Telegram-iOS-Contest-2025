@@ -11,7 +11,8 @@ import SwiftUI
 struct Telegram_ios_24App: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LiquidGlassDemoWrapper()
+                .ignoresSafeArea()
         }
     }
 }
